@@ -1,0 +1,12 @@
+{
+  "name": "proyecto-node-mysql-simple",
+  "version": "1.0.0",
+  "description": "Formulario simple con Node.js sin Express y MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}
